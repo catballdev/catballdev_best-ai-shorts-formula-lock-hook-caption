@@ -1,0 +1,6 @@
+Hook0-2s:6AM glow,"AI ran X"+loop"cost?"
+Cap:word,Anton@mid,gold=nums/verbs(focus)
+Ret:0-2H|2-17Act(re@7,13s)|17-24Bug|24-30Pay->Q
+Tool:Flux9:16,11Labs1.1x,CapCut(cap,1s-cut)
+Ex:06:00 alarm+bal|02:00 bridge;03:30 swap;05:00 mint|Gas loop|+2¢;"Fire AI?"
+Locks:keep glow,cap,Q->ep2
